@@ -5,6 +5,10 @@ try:
     word_to_find = input("Enter the word to find:  ")
     replacement_word = input('Enter the replacement word:')
 
+    if not word_to_find.strip():
+        print("Error: Search word cannot be empty.")
+        exit()
+
     modified_data = data.replace(word_to_find, replacement_word)
 
     with open("data.txt", "w") as file:
